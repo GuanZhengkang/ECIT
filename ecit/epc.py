@@ -72,6 +72,9 @@ def epc(
     if data.shape[0] < data.shape[1]:
         warnings.warn("The number of features is much larger than the sample size!")
 
+    if k>=100:
+        print("k >= 100: treating k as data subset size. Number of subsets = max(1, data.shape[0] // k).")
+        k = max(1, data.shape[0] // k)
 
     return pc_alg(data=data, node_names=node_names, cit=cit, ensemble=ensemble, alpha=alpha, k=k, stable=stable, uc_rule=uc_rule, uc_priority=uc_priority, background_knowledge=background_knowledge, verbose=verbose, show_progress=show_progress, **kwargs)
 
