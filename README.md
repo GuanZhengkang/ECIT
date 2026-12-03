@@ -1,4 +1,4 @@
-# Efficient Ensemble Conditional Independence Test Framework for Causal Discovery (E-CIT)
+# Efficient Ensemble Conditional Independence Test Framework for Causal Discovery (ICLR 2026)
 
 This is the official implementation of the paper **"Efficient Ensemble Conditional Independence Test Framework for Causal Discovery"**, accepted at **ICLR 2026**.
 
